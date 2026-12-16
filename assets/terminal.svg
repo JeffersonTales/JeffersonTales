@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img"
+     aria-label="Terminal: quase todo o meu código está em repositórios privados">
+  <style>
+    text { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 15px; white-space: pre; }
+    .cmd { fill: #e6edf3; } .out { fill: #8b949e; } .err { fill: #ff7b72; } .ok { fill: #7ee787; }
+    .tit { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; font-size: 13px; fill: #8b949e; }
+    .l0 { animation: l0 14s infinite; } @keyframes l0 { 0%,4% { opacity: 0 } 6%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l1 { animation: l1 14s infinite; } @keyframes l1 { 0%,12% { opacity: 0 } 14%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l2 { animation: l2 14s infinite; } @keyframes l2 { 0%,20% { opacity: 0 } 22%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l3 { animation: l3 14s infinite; } @keyframes l3 { 0%,28% { opacity: 0 } 30%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l4 { animation: l4 14s infinite; } @keyframes l4 { 0%,36% { opacity: 0 } 38%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l5 { animation: l5 14s infinite; } @keyframes l5 { 0%,44% { opacity: 0 } 46%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l6 { animation: l6 14s infinite; } @keyframes l6 { 0%,52% { opacity: 0 } 54%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l7 { animation: l7 14s infinite; } @keyframes l7 { 0%,60% { opacity: 0 } 62%,94% { opacity: 1 } 100% { opacity: 0 } }
+    .l8 { animation: l8 14s infinite; } @keyframes l8 { 0%,68% { opacity: 0 } 70%,94% { opacity: 1 } 100% { opacity: 0 } }
+  </style>
+  <rect width="1000" height="284" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect width="1000" height="38" rx="12" fill="#161b22"/><rect y="26" width="1000" height="12" fill="#161b22"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/><circle cx="44" cy="19" r="6" fill="#ffbd2e"/><circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text x="500" y="24" class="tit" text-anchor="middle">jefferson@github: ~/repositorios</text>
+    <text x="28" y="78" class="cmd l0">$ git log --author="Jéfferson" --visibility=public</text>
+    <text x="28" y="100" class="out l1">  Quase nada por aqui... os repositórios públicos são estudos antigos.</text>
+    <text x="28" y="122" class="vazio l2"></text>
+    <text x="28" y="144" class="cmd l3">$ git log --author="Jéfferson" --visibility=private</text>
+    <text x="28" y="166" class="err l4">  fatal: permission denied (e é de propósito)</text>
+    <text x="28" y="188" class="vazio l5"></text>
+    <text x="28" y="210" class="cmd l6">$ git shortlog --summary --all-time</text>
+    <text x="28" y="232" class="ok l7">  ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱  quase tudo acontece em repositórios privados</text>
+    <text x="28" y="254" class="out l8">  → o gráfico de contribuições lá embaixo mostra o ritmo real</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="236" viewBox="0 0 1000 236" role="img"
+     aria-label="Trajetória de 2011 a 2026">
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .ano { font-size: 15px; font-weight: 800; }
+    .t1 { font-size: 12.5px; fill: #e6edf3; font-weight: 600; }
+    .t2 { font-size: 11.5px; fill: #8b949e; }
+    .linha { stroke-dasharray: 900; animation: traça 1.8s ease-out both; }
+    @keyframes traça { from { stroke-dashoffset: 900 } to { stroke-dashoffset: 0 } }
+    @keyframes aparece { from { opacity: 0 } to { opacity: 1 } }
+    .pulso { transform-box: fill-box; transform-origin: center; animation: pulso 2s ease-out infinite; }
+    @keyframes pulso { from { transform: scale(1); opacity: .9 } to { transform: scale(2.6); opacity: 0 } }
+    .n0 { animation: aparece .5s ease-out 0.20s both; } .n1 { animation: aparece .5s ease-out 0.38s both; } .n2 { animation: aparece .5s ease-out 0.56s both; } .n3 { animation: aparece .5s ease-out 0.74s both; } .n4 { animation: aparece .5s ease-out 0.92s both; } .n5 { animation: aparece .5s ease-out 1.10s both; } .n6 { animation: aparece .5s ease-out 1.28s both; } .n7 { animation: aparece .5s ease-out 1.46s both; } .n8 { animation: aparece .5s ease-out 1.64s both; } .n9 { animation: aparece .5s ease-out 1.82s both; }
+  </style>
+  <rect width="1000" height="236" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <line x1="75" y1="130" x2="915" y2="130" stroke="#58a6ff" stroke-width="2.5" class="linha"/>
+  <g class="n n0">
+    <line x1="75" y1="118" x2="75" y2="82" stroke="#30363d"/>
+    <circle cx="75" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="75" y="48" class="ano" fill="#58a6ff" text-anchor="middle">2011</text>
+    <text x="75" y="66" class="t1" text-anchor="middle">Técnico em</text>
+    <text x="75" y="82" class="t2" text-anchor="middle">Informática</text>
+  </g><g class="n n1">
+    <line x1="168" y1="142" x2="168" y2="166" stroke="#30363d"/>
+    <circle cx="168" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="168" y="174" class="ano" fill="#58a6ff" text-anchor="middle">2014</text>
+    <text x="168" y="192" class="t1" text-anchor="middle">Iniciação Científica</text>
+    <text x="168" y="208" class="t2" text-anchor="middle">CNPq · UCS</text>
+  </g><g class="n n2">
+    <line x1="262" y1="118" x2="262" y2="82" stroke="#30363d"/>
+    <circle cx="262" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="262" y="48" class="ano" fill="#58a6ff" text-anchor="middle">2015</text>
+    <text x="262" y="66" class="t1" text-anchor="middle">Exército Brasileiro</text>
+    <text x="262" y="82" class="t2" text-anchor="middle">Aspirante a oficial</text>
+  </g><g class="n n3">
+    <line x1="355" y1="142" x2="355" y2="166" stroke="#30363d"/>
+    <circle cx="355" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="355" y="174" class="ano" fill="#58a6ff" text-anchor="middle">2018</text>
+    <text x="355" y="192" class="t1" text-anchor="middle">Dev ERP e PDV</text>
+    <text x="355" y="208" class="t2" text-anchor="middle">desktop e mobile</text>
+  </g><g class="n n4">
+    <line x1="448" y1="118" x2="448" y2="82" stroke="#30363d"/>
+    <circle cx="448" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="448" y="48" class="ano" fill="#58a6ff" text-anchor="middle">2019</text>
+    <text x="448" y="66" class="t1" text-anchor="middle">Análise e Desenv.</text>
+    <text x="448" y="82" class="t2" text-anchor="middle">de Sistemas · Unisinos</text>
+  </g><g class="n n5">
+    <line x1="542" y1="142" x2="542" y2="166" stroke="#30363d"/>
+    <circle cx="542" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="542" y="174" class="ano" fill="#58a6ff" text-anchor="middle">2023</text>
+    <text x="542" y="192" class="t1" text-anchor="middle">Dev backend</text>
+    <text x="542" y="208" class="t2" text-anchor="middle">sistemas industriais</text>
+  </g><g class="n n6">
+    <line x1="635" y1="118" x2="635" y2="82" stroke="#30363d"/>
+    <circle cx="635" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="635" y="48" class="ano" fill="#58a6ff" text-anchor="middle">2023–24</text>
+    <text x="635" y="66" class="t1" text-anchor="middle">Pós Engenharia</text>
+    <text x="635" y="82" class="t2" text-anchor="middle">de Software · Unisinos</text>
+  </g><g class="n n7">
+    <line x1="728" y1="142" x2="728" y2="166" stroke="#30363d"/>
+    <circle cx="728" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="728" y="174" class="ano" fill="#58a6ff" text-anchor="middle">2024–25</text>
+    <text x="728" y="192" class="t1" text-anchor="middle">Pós Governança</text>
+    <text x="728" y="208" class="t2" text-anchor="middle">de TI · Unisinos</text>
+  </g><g class="n n8">
+    <line x1="822" y1="118" x2="822" y2="82" stroke="#30363d"/>
+    <circle cx="822" cy="130" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/>
+    
+    <text x="822" y="48" class="ano" fill="#58a6ff" text-anchor="middle">2026</text>
+    <text x="822" y="66" class="t1" text-anchor="middle">Software</text>
+    <text x="822" y="82" class="t2" text-anchor="middle">sob medida</text>
+  </g><g class="n n9">
+    <line x1="915" y1="142" x2="915" y2="166" stroke="#30363d"/>
+    <circle cx="915" cy="130" r="9" fill="#0d1117" stroke="#79c0ff" stroke-width="3"/>
+    <circle cx="915" cy="130" r="9" fill="none" stroke="#79c0ff" class="pulso"/>
+    <text x="915" y="174" class="ano" fill="#79c0ff" text-anchor="middle">2026–27</text>
+    <text x="915" y="192" class="t1" text-anchor="middle">Pós Cibersegurança</text>
+    <text x="915" y="208" class="t2" text-anchor="middle">Ofensiva</text>
+  </g>
+</svg>

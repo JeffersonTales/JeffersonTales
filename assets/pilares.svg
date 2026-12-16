@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img"
+     aria-label="Quatro pilares: Desenvolvimento, Engenharia de Software, Governança de TI e Cibersegurança Ofensiva">
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .ic { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 30px; font-weight: 700; }
+    .nm { font-size: 16.5px; font-weight: 700; fill: #e6edf3; }
+    .it { font-size: 13.5px; fill: #8b949e; }
+    @keyframes sobe { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    .c0 { animation: sobe 0.7s ease-out 0.00s both; } .c1 { animation: sobe 0.7s ease-out 0.15s both; } .c2 { animation: sobe 0.7s ease-out 0.30s both; } .c3 { animation: sobe 0.7s ease-out 0.45s both; }
+  </style>
+  <g class="card c0">
+    <rect x="8" y="8" width="232" height="208" rx="12" fill="#0d1117" stroke="#30363d"/>
+    <rect x="8" y="8" width="232" height="5" rx="2" fill="#58a6ff"/>
+    <text x="28" y="62" class="ic" fill="#58a6ff">&lt;/&gt;</text>
+    <text x="28" y="96" class="nm">Desenvolvimento</text>
+    <text x="28" y="128" class="it">› C# · .NET · Blazor</text><text x="28" y="152" class="it">› Web, desktop e mobile</text><text x="28" y="176" class="it">› APIs, integrações, ERP</text>
+  </g><g class="card c1">
+    <rect x="256" y="8" width="232" height="208" rx="12" fill="#0d1117" stroke="#30363d"/>
+    <rect x="256" y="8" width="232" height="5" rx="2" fill="#3fb950"/>
+    <text x="276" y="62" class="ic" fill="#3fb950">{ }</text>
+    <text x="276" y="96" class="nm">Engenharia de Software</text>
+    <text x="276" y="128" class="it">› Clean Architecture · DDD</text><text x="276" y="152" class="it">› SOLID e padrões de projeto</text><text x="276" y="176" class="it">› Spec-Driven Development</text>
+  </g><g class="card c2">
+    <rect x="504" y="8" width="232" height="208" rx="12" fill="#0d1117" stroke="#30363d"/>
+    <rect x="504" y="8" width="232" height="5" rx="2" fill="#d29922"/>
+    <text x="524" y="62" class="ic" fill="#d29922">[✓]</text>
+    <text x="524" y="96" class="nm">Governança de TI</text>
+    <text x="524" y="128" class="it">› COBIT 2019 · ITIL 4</text><text x="524" y="152" class="it">› Governança de IA agêntica</text><text x="524" y="176" class="it">› Gestão de configuração</text>
+  </g><g class="card c3">
+    <rect x="752" y="8" width="232" height="208" rx="12" fill="#0d1117" stroke="#30363d"/>
+    <rect x="752" y="8" width="232" height="5" rx="2" fill="#f85149"/>
+    <text x="772" y="62" class="ic" fill="#f85149">⚔</text>
+    <text x="772" y="96" class="nm">Cibersegurança Ofensiva</text>
+    <text x="772" y="128" class="it">› Pós em andamento (2026–27)</text><text x="772" y="152" class="it">› Labs em VMs: Kali, AD, Burp</text><text x="772" y="176" class="it">› Network Defense Essentials</text>
+  </g>
+</svg>

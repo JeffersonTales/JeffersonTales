@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img"
+     aria-label="Jéfferson Tales Canalli: Desenvolvimento, Engenharia de Software, Governança de TI e Cibersegurança Ofensiva">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+    <pattern id="grade" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1d2a44" stroke-width="1"/></pattern>
+    <linearGradient id="nome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6edf3"/><stop offset="1" stop-color="#79c0ff"/></linearGradient>
+    <clipPath id="r"><rect width="1000" height="230" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .nome { font-size: 46px; font-weight: 800; fill: url(#nome); }
+    .cmd { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; font-size: 16px; fill: #7ee787; }
+    .pilar { font-size: 15px; fill: #c9d1d9; font-weight: 600; }
+    .loc { font-size: 14px; fill: #8b949e; }
+    .cursor { animation: pisca 1s steps(1) infinite; }
+    @keyframes pisca { 50% { opacity: 0 } }
+    .scan { animation: scan 7s linear infinite; }
+    @keyframes scan { from { transform: translateY(-40px) } to { transform: translateY(260px) } }
+    .surge { animation: surge 1.2s ease-out both; }
+    @keyframes surge { from { opacity: 0; transform: translateX(-12px) } to { opacity: 1; transform: none } }
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1000" height="230" fill="url(#bg)"/>
+    <rect width="1000" height="230" fill="url(#grade)" opacity=".8"/>
+    <rect class="scan" x="0" y="0" width="1000" height="36" fill="#58a6ff" opacity=".06"/>
+    <circle cx="905" cy="40" r="110" fill="#58a6ff" opacity=".07"/>
+    <circle cx="960" cy="200" r="70" fill="#f85149" opacity=".07"/>
+    <text x="60" y="52" class="cmd surge">$ whoami<tspan class="cursor">▌</tspan></text>
+    <text x="60" y="112" class="nome">Jéfferson Tales Canalli</text>
+    <text x="62" y="140" class="loc">Caxias do Sul · RS · Brasil</text>
+    <circle cx="60" cy="176" r="5" fill="#58a6ff"/><text x="72" y="181" class="pilar">Desenvolvimento</text><circle cx="255" cy="176" r="5" fill="#3fb950"/><text x="267" y="181" class="pilar">Engenharia de Software</text><circle cx="520" cy="176" r="5" fill="#d29922"/><text x="532" y="181" class="pilar">Governança de TI</text><circle cx="720" cy="176" r="5" fill="#f85149"/><text x="732" y="181" class="pilar">Cibersegurança Ofensiva</text>
+    <rect x="0" y="226" width="1000" height="4" fill="#58a6ff"/>
+    <rect x="250" y="226" width="250" height="4" fill="#3fb950"/>
+    <rect x="500" y="226" width="250" height="4" fill="#d29922"/>
+    <rect x="750" y="226" width="250" height="4" fill="#f85149"/>
+  </g>
+</svg>
